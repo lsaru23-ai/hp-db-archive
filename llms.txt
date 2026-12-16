@@ -129,6 +129,8 @@
 - [\[Halmittokdalm Research Lab\] Opening](https://lsaru23-ai.github.io/hp-db-archive/en/lab-0.html)
 - [\[뚱땅뚱땅 할미똑닮 연구소\] 1편 — 모든 것은 광복절 유튜브에서 시작되었다](https://lsaru23-ai.github.io/hp-db-archive/lab-1.html)
 - [\[Halmittokdalm Research Lab\] Part 1 — It All Began with a Liberation Day YouTube Video](https://lsaru23-ai.github.io/hp-db-archive/en/lab-1.html)
+- [\[다락방에서 나온 것들\] 예고편 — 상자를 열기 전에](https://lsaru23-ai.github.io/hp-db-archive/attic-teaser.html)
+- [\[From the Attic\] Teaser — Before We Open the Boxes](https://lsaru23-ai.github.io/hp-db-archive/en/attic-teaser.html)
 
 - 공개 채널: [X @hp_db_archive](https://x.com/hp_db_archive) · [Threads @hp_db_archive](https://www.threads.com/@hp_db_archive)
 - [전체 본문 한 파일](https://lsaru23-ai.github.io/hp-db-archive/llms-full.txt): 10편과 번외편 3편, 게시판 「128년의 기록과 보도」 17편 전문·참고자료
