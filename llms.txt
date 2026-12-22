@@ -153,6 +153,8 @@
 - [\[Halmittokdalm Research Lab\] Part 2 — Fact-Checking × 10,000,000](https://lsaru23-ai.github.io/hp-db-archive/en/lab-2.html)
 - [\[Halmittokdalm Research Lab\] Part 3 — One Connection Leads to Another](https://lsaru23-ai.github.io/hp-db-archive/en/lab-3.html)
 - [\[Halmittokdalm Research Lab\] Part 4 — Our Research Lab Has AI Employees](https://lsaru23-ai.github.io/hp-db-archive/en/lab-4.html)
+- [\[뚱땅뚱땅 할미똑닮 연구소\] 5편 — 연구소의 숨은 공신들](https://lsaru23-ai.github.io/hp-db-archive/lab-5.html)
+- [\[Halmittokdalm Research Lab\] Part 5 — The Unsung Heroes of Our Lab](https://lsaru23-ai.github.io/hp-db-archive/en/lab-5.html)
 - [\[다락방에서 나온 것들\] 예고편 — 상자를 열기 전에](https://lsaru23-ai.github.io/hp-db-archive/attic-teaser.html)
 - [\[From the Attic\] Teaser — Before We Open the Boxes](https://lsaru23-ai.github.io/hp-db-archive/en/attic-teaser.html)
 - [\[다락방에서 나온 것들\] 한 사람, 여러 이름 — 옛 문서 속에서 선조를 찾는 법](https://lsaru23-ai.github.io/hp-db-archive/attic-names.html)
