@@ -147,6 +147,15 @@
 - [\[흩어진 이야기를 찾아서\] ⑤ 세심정, 마음을 씻는 정자](https://lsaru23-ai.github.io/hp-db-archive/scattered-5.html)
 - [\[Searching for Scattered Stories\] ⑤ Sesimjeong, the Pavilion for Washing the Mind](https://lsaru23-ai.github.io/hp-db-archive/en/scattered-5.html)
 
+## 우리가 살았던 집
+
+- [\[우리가 살았던 집\] 제1편 — 아래는 뜨겁고, 위는 차가웠던 겨울](https://lsaru23-ai.github.io/hp-db-archive/house-1.html)
+- [\[The House We Kept Coming Back To\] Part 1 — Hot Below, Cold Above: Winters in the Old House](https://lsaru23-ai.github.io/hp-db-archive/en/house-1.html)
+- [\[우리가 살았던 집\] 제2편 — 모기장 속의 여름밤](https://lsaru23-ai.github.io/hp-db-archive/house-2.html)
+- [\[The House We Kept Coming Back To\] Part 2 — Summer Nights Under the Mosquito Net](https://lsaru23-ai.github.io/hp-db-archive/en/house-2.html)
+- [\[우리가 살았던 집\] 제3편 — 할머니가 기뻐하셨던 날](https://lsaru23-ai.github.io/hp-db-archive/house-3.html)
+- [\[The House We Kept Coming Back To\] Part 3 — The Day My Grandmother Was Glad](https://lsaru23-ai.github.io/hp-db-archive/en/house-3.html)
+
 ## 뚱땅뚱땅 할미똑닮 연구소
 
 - [\[뚱땅뚱땅 할미똑닮 연구소\] 여는 글](https://lsaru23-ai.github.io/hp-db-archive/lab-0.html)
