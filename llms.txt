@@ -146,6 +146,10 @@
 - [\[Searching for Scattered Stories\] ④ "Our Shin Is Here!"](https://lsaru23-ai.github.io/hp-db-archive/en/scattered-4.html)
 - [\[흩어진 이야기를 찾아서\] ⑤ 세심정, 마음을 씻는 정자](https://lsaru23-ai.github.io/hp-db-archive/scattered-5.html)
 - [\[Searching for Scattered Stories\] ⑤ Sesimjeong, the Pavilion for Washing the Mind](https://lsaru23-ai.github.io/hp-db-archive/en/scattered-5.html)
+- [\[흩어진 이야기를 찾아서\] ⑥ 통도사에 남은 이름](https://lsaru23-ai.github.io/hp-db-archive/scattered-6.html)
+- [\[Searching for Scattered Stories\] ⑥ Names Left at Tongdosa](https://lsaru23-ai.github.io/hp-db-archive/en/scattered-6.html)
+- [\[흩어진 이야기를 찾아서\] ⑦ 사라진 연정, 그 뒤](https://lsaru23-ai.github.io/hp-db-archive/scattered-7.html)
+- [\[Searching for Scattered Stories\] ⑦ The Lost Lotus Pavilion, Continued](https://lsaru23-ai.github.io/hp-db-archive/en/scattered-7.html)
 
 ## 우리가 살았던 집
 
@@ -159,6 +163,10 @@
 - [\[The House We Kept Coming Back To\] Part 4 — A Student in Seoul, a Student in Gwangju](https://lsaru23-ai.github.io/hp-db-archive/en/house-4.html)
 - [\[우리가 살았던 집\] 제5편 — 옥 할머니와 다듬이 방망이](https://lsaru23-ai.github.io/hp-db-archive/house-5.html)
 - [\[The House We Kept Coming Back To\] Part 5 — Grandma Ok and the Laundry Bat](https://lsaru23-ai.github.io/hp-db-archive/en/house-5.html)
+- [\[우리가 살았던 집\] 제6편 — 안채 앞에 섰던 사람들](https://lsaru23-ai.github.io/hp-db-archive/house-6.html)
+- [\[The House We Kept Coming Back To\] Part 6 — The People Who Stood Before the Inner Quarters](https://lsaru23-ai.github.io/hp-db-archive/en/house-6.html)
+- [\[우리가 살았던 집\] 제7편 — 사라진 문들](https://lsaru23-ai.github.io/hp-db-archive/house-7.html)
+- [\[The House We Kept Coming Back To\] Part 7 — The Gates That Disappeared](https://lsaru23-ai.github.io/hp-db-archive/en/house-7.html)
 
 ## 뚱땅뚱땅 할미똑닮 연구소
 
